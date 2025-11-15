@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Falls FanClub - Contacto</title>
+
+    <link rel="stylesheet" href="estiloscolores.css" type="text/css">
+
+    <style>
+            @media screen and (orientation: portrait) {
+  
+  body {
+    
+    display: flex;
+    flex-direction: column;
+  }
+}
+        </style>
+
+    <style>
+            @media screen and (min-width: 768px) { 
+  body {
+    
+    display: flex;
+    flex-direction: column;
+  }
+}
+        </style>
+
+        <style>
+            
+            img {
+  max-width: 100%; 
+  height: auto;   
+}
+
+@media (max-width: 480px) {
+  img.adaptable {
+    width: 80%; 
+  }
+}
+        </style>
+
+        <style>
+            
+body {
+  font-size: 16px;
+}
+
+
+@media (min-width: 768px) {
+  body {
+    font-size: 18px; 
+  }
+  h1 {
+    font-size: 2.5em;
+  }
+}
+        </style>
+
+        <style>
+            
+         .contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bloque {
+  width: 100%; 
+}
+
+@media (min-width: 600px) {
+  .bloque {
+    width: 48%; 
+  }
+}
+
+@media (min-width: 992px) {
+  .bloque {
+    width: 30%; 
+  }
+}
+        </style>
+
+</head>
+
+<body>
+<nav>
+<ul class="sinpuntos">
+    <li>
+        
+        <a class="textoboton contenedor" href="index.html">HOME</a>
+    </li>
+    <li>
+        <a class="textoboton contenedor" href="personajes.html">Personajes</a>
+    </li>
+    <li>
+        <a class="textoboton contenedor" href="episodios.html">Episodios</a>
+    </li>
+    <li>
+        <a class="textoboton contenedor" href="contacto.html">Contacto</a>
+    </li>
+</ul>
+</nav>
+    <header></header>
+
+<h1>
+    Contacto - Gravity Falls
+</h1>
+
+    <main>
+        <form action="mailto:mbelaich@uade.edu.ar">
+            <div class="form-group">
+                <label for="fname">Nombre:</label>
+                <input type="text" id="fname" name="fname" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lname">Apellido:</label>
+                <input type="text" id="lname" name="lname" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="1" max="120" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="comentario">Comentario:</label>
+                <textarea name="comentario" id="comentario" rows="6" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Enviar">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+Derechos Reservados 2025 Gonzalo Costes
+    </footer>
+</body>
+</html>
